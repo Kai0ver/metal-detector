@@ -1,0 +1,23 @@
+PACKAGE 'soic-8_3_9x4_9mm_p1_27mm'
+CLASS IC
+PINCOUNT 8
+PINORDER MAIN ,
+	NC__1,
+	IN_A__2,
+	GND__3,
+	IN_B__4,
+	OUT_B__5,
+	V_?DD?__6,
+	OUT_A__7,
+	NC__8
+FUNCTION MAIN MAIN ,
+	1,
+	2,
+	3,
+	4,
+	5,
+	6,
+	7,
+	8
+PACKAGEPROP VALUE TC4427xOA
+END

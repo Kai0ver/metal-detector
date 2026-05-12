@@ -1,0 +1,378 @@
+(NETLIST)
+(Source: C:\Users\Stanislav\Desktop\яї\esp metal detection\esp detection\prosto metal detection\prosto metal detection.kicad_sch)
+(Date: 2026-04-29T22:47:04+0300)
+$PACKAGES
+! '100_____resistor_smd_r_0805_2012metric' ! ''100????'' ; R8
+! '100nf_pcm_capacitor_smd_akl_c_0805_2012metric' ! '100nF' ; C7,
+	C9,
+	C13,
+	C14,
+	C16,
+	C17,
+	C18,
+	C19,
+	C20
+! '100pf_pcm_capacitor_smd_akl_c_0805_2012metric' ! '100pF' ; C3,
+	C23
+! '100uf_pcm_capacitor_smd_akl_c_0805_2012metric' ! '100uF' ; C21
+! '10_____resistor_smd_r_0805_2012metric' ! ''10????'' ; R4
+! '10k_potentiometer_tht_potentiometer_bourns_3386p_vertical' ! '10k' ; R2
+! '10k_resistor_smd_r_0805_2012metric' ! '10k' ; R1,
+	R6,
+	R7,
+	R11,
+	R12,
+	R13
+! '10uf_capacitor_tht_cp_radial_d8_0mm_p3_50mm' ! '10uF' ; C8,
+	C22
+! '1_2k_resistor_smd_r_0805_2012metric' ! ''1.2k'' ; R9
+! '1k_resistor_smd_r_0805_2012metric' ! '1k' ; R14,
+	R15
+! '1n4148_pcm_diode_tht_akl_d_do-35_sod27_p7_62mm_horizontal' ! '1N4148' ; D2,
+	D3,
+	D7
+! '20pf_pcm_capacitor_smd_akl_c_0805_2012metric' ! '20pF' ; C4,
+	C5
+! '220uf_capacitor_tht_cp_radial_d8_0mm_p3_50mm' ! '220uF' ; C6
+! '220uf_pcm_capacitor_smd_akl_c_0805_2012metric' ! '220uF' ; C10,
+	C11
+! '22_____resistor_smd_r_0805_2012metric' ! ''22????'' ; R5
+! '470uf_capacitor_tht_cp_radial_d8_0mm_p3_50mm' ! '470uF' ; C2
+! '47uf_capacitor_tht_cp_radial_d8_0mm_p3_50mm' ! '47uF' ; C12
+! '47uh_inductor_smd_l_bourns_srr1260' ! '47uH' ; L1,
+	L2
+! '4_7k_resistor_smd_r_0805_2012metric' ! ''4.7k'' ; R3,
+	R10
+! '4_7uf_pcm_capacitor_smd_akl_c_0805_2012metric' ! ''4.7uF'' ; C1
+! '8mhz_crystal_crystal_smd_hc49-sd' ! '8MHz' ; Y1
+! '__diode_smd_d_sma' ! ''~'' ; D1,
+	D5
+! '__pcm_capacitor_tht_akl_c_rect_l13_5mm_w5_0mm_p10_00mm_fks3_fkp3_mks4' ! ''~'' ; C15
+! 'ad8221arz_package_so_soic-8_3_9x4_9mm_p1_27mm' ! 'AD8221ARZ' ; U3
+! 'ams1117-3_3_package_to_sot_smd_sot-223-3_tabpin2' ! ''AMS1117-3.3'' ; U2
+! 'conn_01x04_connector_pinheader_2_54mm_pinheader_1x04_p2_54mm_vertical' ! 'Conn_01x04' ; J2
+! 'din-5_connector_pinsocket_2_54mm_pinsocket_1x05_p2_54mm_vertical' ! ''DIN-5'' ; J6
+! 'irfz44n_pcm_package_to_sot_tht_akl_to-220-3_vertical_gds' ! 'IRFZ44N' ; Q1,
+	Q2
+! 'jst_2mm_lipo_connector_jst_jst_ph_b2b-ph-k_1x02_p2_00mm_vertical' ! 'JST_2mm_LiPo' ; J1
+! 'lm2596s-3_3_package_to_sot_smd_to-263-5_tabpin3' ! ''LM2596S-3.3'' ; U6
+! 'lm2596s-5_package_to_sot_smd_to-263-5_tabpin3' ! ''LM2596S-5'' ; U1
+! 'lm386_pcm_fab_soic-8_3_9x4_9mm_p1_27mm' ! 'LM386' ; U7
+! 'mcp602_pcm_package_so_akl_soic-8_3_9x4_9mm_p1_27mm' ! 'MCP602' ; U10
+! 'pinheader_01x02_p2_54mm_vertical_tht_d1_4mm_pcm_fab_pinheader_01x02_p2_54mm_vertical_tht_d1_4mm' ! ''PinHeader_01x02_P2.54mm_Vertical_THT_D1.4mm'' ; J3,
+	J4,
+	J5
+! 'stm32f103c8tx_package_qfp_lqfp-48_7x7mm_p0_5mm' ! 'STM32F103C8Tx' ; U5
+! 'switch_tactile_cnk_button_switch_tht_sw_push_6mm_h8mm' ! 'Switch_Tactile_CnK' ; SW1,
+	SW2,
+	SW4,
+	SW5
+! 'tc4427xoa_package_so_soic-8_3_9x4_9mm_p1_27mm' ! 'TC4427xOA' ; U4
+! 'tft_320x240_connector_pinheader_2_54mm_pinheader_1x14_p2_54mm_vertical' ! 'TFT_320x240' ; U9
+$A_PROPERTIES
+'ROOM' '/Display_UI/' ; C6,
+	C7,
+	C8,
+	C21,
+	C22,
+	J3,
+	R2,
+	R9,
+	U7,
+	U9
+'ROOM' '/MCU_Core/' ; C4,
+	C5,
+	C16,
+	C17,
+	C18,
+	C19,
+	C20,
+	J2,
+	R11,
+	SW1,
+	SW2,
+	SW3,
+	SW4,
+	SW5,
+	U5,
+	Y1
+'ROOM' '/Power_Stage/' ; C2,
+	C9,
+	C10,
+	C11,
+	C12,
+	C13,
+	C14,
+	D1,
+	D5,
+	D6,
+	J1,
+	L1,
+	L2,
+	R1,
+	R3,
+	U1,
+	U2,
+	U6
+'ROOM' '/RX_Stage/' ; C3,
+	C23,
+	D2,
+	D3,
+	D4,
+	D7,
+	J4,
+	J5,
+	J6,
+	R6,
+	R7,
+	R8,
+	R10,
+	R14,
+	R15,
+	U3,
+	U10
+'ROOM' '/TX_Stage/' ; C1,
+	C15,
+	Q1,
+	Q2,
+	R4,
+	R5,
+	R12,
+	R13,
+	U4
+$NETS
+'/DISPLAY_UI/+5V'; C7.1,
+	C21.1,
+	U7.6,
+	U9.1
+/DISPLAY_UI/AUDIO_OUT; R2.2
+/DISPLAY_UI/DYNAMIC; C6.1,
+	J3.1
+/DISPLAY_UI/LCD_BL; U9.8
+/DISPLAY_UI/LCD_CS; U9.3
+/DISPLAY_UI/LCD_DC; U9.5
+/DISPLAY_UI/LCD_RST; U9.4
+/DISPLAY_UI/MOSI; U9.6
+/DISPLAY_UI/SCK; U9.7
+'/MCU_CORE/+3.3V_DIG'; C17.2,
+	C18.2,
+	C19.2,
+	J2.1,
+	U5.1,
+	U5.24,
+	U5.36,
+	U5.48
+'/MCU_CORE/3.3V_CLEAN'; C20.2,
+	U5.9
+/MCU_CORE/AUDIO_OUT; U5.14
+/MCU_CORE/BATT_SENSE; U5.10
+/MCU_CORE/LCD_BL; U5.22
+/MCU_CORE/LCD_CS; U5.18
+/MCU_CORE/LCD_DC; U5.19
+/MCU_CORE/LCD_RST; U5.21
+/MCU_CORE/MOSI; U5.17
+/MCU_CORE/PWM_IN; U5.30
+/MCU_CORE/PWM_TX; U5.29
+/MCU_CORE/SCK; U5.15
+/MCU_CORE/SIG_OUT; U5.11
+/MCU_CORE/SWCLK; J2.3,
+	U5.37
+/MCU_CORE/SWDIO; J2.2,
+	U5.34
+'/POWER_STAGE/+3.3V_DIG'; C11.2,
+	L2.2,
+	U6.4
+'/POWER_STAGE/+5V'; C10.1,
+	L1.2,
+	U1.4,
+	U2.3
+'/POWER_STAGE/3.3V_CLEAN'; C12.1,
+	C13.1,
+	U2.2
+/POWER_STAGE/BATT_SENSE; C14.2,
+	R1.1,
+	R3.2
+/POWER_STAGE/V_RAW; C2.1,
+	C9.1,
+	D1.1,
+	R1.2,
+	U1.1,
+	U6.1
+'/RX_STAGE/3.3V_CLEAN'; D3.1,
+	D4.1,
+	R6.1,
+	U3.8
+/RX_STAGE/RX_1; J4.1,
+	J6.5,
+	R14.2
+/RX_STAGE/RX_2; J4.2,
+	J6.4,
+	R15.2
+/RX_STAGE/SIG_OUT; R8.1
+/RX_STAGE/TX_1; J5.1,
+	J6.2
+/RX_STAGE/TX_2; J5.2,
+	J6.1
+/RX_STAGE/V_REF; U3.6,
+	U10.1,
+	U10.2
+/TX_STAGE/PWM_IN; U4.4
+/TX_STAGE/PWM_TX; U4.2
+/TX_STAGE/TX_1; C15.2
+/TX_STAGE/TX_2; Q2.2
+/TX_STAGE/V_BATT; C1.1,
+	U4.6
+GND; C1.2,
+	C2.2,
+	C3.2,
+	C4.1,
+	C5.2,
+	C7.2,
+	C9.2,
+	C10.2,
+	C11.1,
+	C12.2,
+	C13.2,
+	C14.1,
+	C16.2,
+	C17.1,
+	C18.1,
+	C19.1,
+	C20.1,
+	C21.2,
+	C22.1,
+	C23.1,
+	D2.1,
+	D5.2,
+	D6.2,
+	D7.1,
+	J1.1,
+	J2.4,
+	J3.2,
+	J6.3,
+	Q1.3,
+	Q2.3,
+	R2.1,
+	R3.1,
+	R7.1,
+	R11.1,
+	R12.1,
+	R13.2,
+	SW1.1,
+	SW2.1,
+	SW3.1,
+	SW4.1,
+	SW5.1,
+	U1.3,
+	U1.5,
+	U2.1,
+	U3.5,
+	U4.3,
+	U5.8,
+	U5.23,
+	U5.35,
+	U5.47,
+	U6.3,
+	U6.5,
+	U7.2,
+	U7.4,
+	U9.2
+'NET-(C22--)'; C22.2,
+	U7.7
+'NET-(C6--)'; C6.2,
+	U7.5
+'NET-(C8-+)'; C8.1,
+	R9.2
+'NET-(C8--)'; C8.2,
+	U7.1
+'NET-(D2-A)'; C3.1,
+	D2.2,
+	D3.2,
+	R14.1,
+	U3.4
+'NET-(D4-A)'; C23.2,
+	D4.2,
+	D7.2,
+	R15.1,
+	U3.1
+'NET-(J1-+)'; D1.2,
+	J1.2
+'NET-(L1-+)'; D5.1,
+	L1.1,
+	U1.2
+'NET-(L2-+)'; D6.1,
+	L2.1,
+	U6.2
+'NET-(Q1-D)'; C15.1,
+	Q1.2
+'NET-(Q1-G)'; Q1.1,
+	R4.1,
+	R13.1
+'NET-(Q2-G)'; Q2.1,
+	R5.1,
+	R12.2
+'NET-(R10-+)'; R10.1,
+	U3.2
+'NET-(R10--)'; R10.2,
+	U3.3
+'NET-(R11--)'; R11.2,
+	U5.44
+'NET-(R4--)'; R4.2,
+	U4.7
+'NET-(R5--)'; R5.2,
+	U4.5
+'NET-(R6--)'; R6.2,
+	R7.2,
+	U10.3
+'NET-(R8--)'; R8.2,
+	U3.7
+'NET-(R9-+)'; R9.1,
+	U7.8
+'NET-(U5-NRST)'; C16.1,
+	U5.7
+'NET-(U5-PB3)'; SW5.2,
+	U5.39
+'NET-(U5-PB6)'; SW1.2,
+	U5.42
+'NET-(U5-PB7)'; SW2.2,
+	U5.43
+'NET-(U5-PB8)'; SW3.2,
+	U5.45
+'NET-(U5-PB9)'; SW4.2,
+	U5.46
+'NET-(U5-PD0)'; C4.2,
+	U5.5,
+	Y1.1
+'NET-(U5-PD1)'; C5.1,
+	U5.6,
+	Y1.2
+'NET-(U7-+)'; R2.3,
+	U7.3
+'UNCONNECTED-(J1-PADNC1)'; J1.NC1
+'UNCONNECTED-(J1-PADNC2)'; J1.NC2
+'UNCONNECTED-(U4-NC-PAD1)'; U4.1
+'UNCONNECTED-(U4-NC-PAD8)'; U4.8
+'UNCONNECTED-(U5-PA10-PAD31)'; U5.31
+'UNCONNECTED-(U5-PA11-PAD32)'; U5.32
+'UNCONNECTED-(U5-PA12-PAD33)'; U5.33
+'UNCONNECTED-(U5-PA15-PAD38)'; U5.38
+'UNCONNECTED-(U5-PA2-PAD12)'; U5.12
+'UNCONNECTED-(U5-PA3-PAD13)'; U5.13
+'UNCONNECTED-(U5-PA6-PAD16)'; U5.16
+'UNCONNECTED-(U5-PB12-PAD25)'; U5.25
+'UNCONNECTED-(U5-PB13-PAD26)'; U5.26
+'UNCONNECTED-(U5-PB14-PAD27)'; U5.27
+'UNCONNECTED-(U5-PB15-PAD28)'; U5.28
+'UNCONNECTED-(U5-PB2-PAD20)'; U5.20
+'UNCONNECTED-(U5-PB4-PAD40)'; U5.40
+'UNCONNECTED-(U5-PB5-PAD41)'; U5.41
+'UNCONNECTED-(U5-PC13-PAD2)'; U5.2
+'UNCONNECTED-(U5-PC14-PAD3)'; U5.3
+'UNCONNECTED-(U5-PC15-PAD4)'; U5.4
+'UNCONNECTED-(U9-MISO-PAD9)'; U9.9
+'UNCONNECTED-(U9-PAD10)'; U9.10
+'UNCONNECTED-(U9-PAD11)'; U9.11
+'UNCONNECTED-(U9-PAD12)'; U9.12
+'UNCONNECTED-(U9-PAD13)'; U9.13
+'UNCONNECTED-(U9-PAD14)'; U9.14
+$END

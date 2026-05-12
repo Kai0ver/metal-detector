@@ -1,0 +1,35 @@
+PACKAGE 'pinheader_1x14_p2_54mm_vertical'
+CLASS IC
+PINCOUNT 14
+PINORDER MAIN ,
+	VCC__1,
+	GND__2,
+	CS__3,
+	RST__4,
+	DC__5,
+	MOSI__6,
+	SCK__7,
+	LED__8,
+	MISO__9,
+	?__10,
+	?__11,
+	?__12,
+	?__13,
+	?__14
+FUNCTION MAIN MAIN ,
+	1,
+	2,
+	3,
+	4,
+	5,
+	6,
+	7,
+	8,
+	9,
+	10,
+	11,
+	12,
+	13,
+	14
+PACKAGEPROP VALUE TFT_320x240
+END

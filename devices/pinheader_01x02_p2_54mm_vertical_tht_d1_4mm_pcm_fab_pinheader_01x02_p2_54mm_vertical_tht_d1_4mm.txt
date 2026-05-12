@@ -1,0 +1,11 @@
+PACKAGE 'pinheader_01x02_p2_54mm_vertical_tht_d1_4mm'
+CLASS IC
+PINCOUNT 2
+PINORDER MAIN ,
+	Pin_1__1,
+	Pin_2__2
+FUNCTION MAIN MAIN ,
+	1,
+	2
+PACKAGEPROP VALUE 'PinHeader_01x02_P2.54mm_Vertical_THT_D1.4mm'
+END

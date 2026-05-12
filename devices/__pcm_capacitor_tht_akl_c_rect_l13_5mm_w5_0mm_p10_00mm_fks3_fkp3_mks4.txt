@@ -1,0 +1,11 @@
+PACKAGE 'c_rect_l13_5mm_w5_0mm_p10_00mm_fks3_fkp3_mks4'
+CLASS IC
+PINCOUNT 2
+PINORDER MAIN ,
+	?__1,
+	?__2
+FUNCTION MAIN MAIN ,
+	1,
+	2
+PACKAGEPROP VALUE '~'
+END

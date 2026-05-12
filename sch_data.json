@@ -1,0 +1,828 @@
+[
+    {
+        "sheet_name": "Main Sheet",
+        "sheet_path": "C:/kicad_project/prosto_metal_detection/prosto metal detection.kicad_sch",
+        "paper": {
+            "paper_height": 210,
+            "paper_width": 297
+        },
+        "symbols": [],
+        "sheet_files": [
+            {
+                "sheet_name": "MCU_Core",
+                "sheet_file": "MCU.kicad_sch",
+                "sheet_path": "C:/kicad_project/prosto_metal_detection\\MCU.kicad_sch",
+                "x_position": 83.82,
+                "y_position": 103.4546,
+                "rotation": 0
+            },
+            {
+                "sheet_name": "Display_UI",
+                "sheet_file": "display.kicad_sch",
+                "sheet_path": "C:/kicad_project/prosto_metal_detection\\display.kicad_sch",
+                "x_position": 152.4,
+                "y_position": 104.7246,
+                "rotation": 0
+            },
+            {
+                "sheet_name": "RX_Stage",
+                "sheet_file": "RX.kicad_sch",
+                "sheet_path": "C:/kicad_project/prosto_metal_detection\\RX.kicad_sch",
+                "x_position": 220.98,
+                "y_position": 105.9946,
+                "rotation": 0
+            },
+            {
+                "sheet_name": "TX_Stage",
+                "sheet_file": "TX.kicad_sch",
+                "sheet_path": "C:/kicad_project/prosto_metal_detection\\TX.kicad_sch",
+                "x_position": 16.51,
+                "y_position": 102.1846,
+                "rotation": 0
+            },
+            {
+                "sheet_name": "Power_Stage",
+                "sheet_file": "power.kicad_sch",
+                "sheet_path": "C:/kicad_project/prosto_metal_detection\\power.kicad_sch",
+                "x_position": 15.24,
+                "y_position": 186.0046,
+                "rotation": 0
+            }
+        ]
+    },
+    {
+        "sheet_name": "MCU_Core",
+        "sheet_path": "C:/kicad_project/prosto_metal_detection\\MCU.kicad_sch",
+        "paper": {
+            "paper_height": 210,
+            "paper_width": 297
+        },
+        "symbols": [
+            {
+                "reference": "C16",
+                "x_position": 137.16,
+                "y_position": 52.07,
+                "rotation": 270
+            },
+            {
+                "reference": "#PWR024",
+                "x_position": 55.88,
+                "y_position": 102.87,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR022",
+                "x_position": 92.71,
+                "y_position": 97.79,
+                "rotation": 0
+            },
+            {
+                "reference": "C17",
+                "x_position": 156.21,
+                "y_position": 40.64,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR013",
+                "x_position": 129.54,
+                "y_position": 52.07,
+                "rotation": 270
+            },
+            {
+                "reference": "SW4",
+                "x_position": 60.96,
+                "y_position": 102.87,
+                "rotation": 0
+            },
+            {
+                "reference": "SW2",
+                "x_position": 97.79,
+                "y_position": 97.79,
+                "rotation": 0
+            },
+            {
+                "reference": "J2",
+                "x_position": 87.63,
+                "y_position": 135.89,
+                "rotation": 0
+            },
+            {
+                "reference": "R11",
+                "x_position": 135.89,
+                "y_position": 57.15,
+                "rotation": 90
+            },
+            {
+                "reference": "Y1",
+                "x_position": 127,
+                "y_position": 64.77,
+                "rotation": 270
+            },
+            {
+                "reference": "SW1",
+                "x_position": 113.03,
+                "y_position": 95.25,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR020",
+                "x_position": 109.22,
+                "y_position": 85.09,
+                "rotation": 0
+            },
+            {
+                "reference": "C19",
+                "x_position": 162.56,
+                "y_position": 30.48,
+                "rotation": 270
+            },
+            {
+                "reference": "#PWR014",
+                "x_position": 161.29,
+                "y_position": 36.83,
+                "rotation": 180
+            },
+            {
+                "reference": "#PWR017",
+                "x_position": 168.91,
+                "y_position": 35.56,
+                "rotation": 180
+            },
+            {
+                "reference": "#PWR016",
+                "x_position": 166.37,
+                "y_position": 30.48,
+                "rotation": 180
+            },
+            {
+                "reference": "C20",
+                "x_position": 168.91,
+                "y_position": 39.37,
+                "rotation": 0
+            },
+            {
+                "reference": "SW5",
+                "x_position": 114.3,
+                "y_position": 85.09,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR018",
+                "x_position": 133.35,
+                "y_position": 74.93,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR012",
+                "x_position": 161.29,
+                "y_position": 125.73,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR021",
+                "x_position": 107.95,
+                "y_position": 95.25,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR015",
+                "x_position": 156.21,
+                "y_position": 36.83,
+                "rotation": 180
+            },
+            {
+                "reference": "#PWR019",
+                "x_position": 82.55,
+                "y_position": 140.97,
+                "rotation": 0
+            },
+            {
+                "reference": "C4",
+                "x_position": 129.54,
+                "y_position": 55.88,
+                "rotation": 0
+            },
+            {
+                "reference": "C18",
+                "x_position": 161.29,
+                "y_position": 40.64,
+                "rotation": 0
+            },
+            {
+                "reference": "SW3",
+                "x_position": 78.74,
+                "y_position": 100.33,
+                "rotation": 0
+            },
+            {
+                "reference": "C5",
+                "x_position": 133.35,
+                "y_position": 71.12,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR023",
+                "x_position": 73.66,
+                "y_position": 100.33,
+                "rotation": 0
+            },
+            {
+                "reference": "U5",
+                "x_position": 158.75,
+                "y_position": 85.09,
+                "rotation": 0
+            }
+        ],
+        "sheet_files": []
+    },
+    {
+        "sheet_name": "Display_UI",
+        "sheet_path": "C:/kicad_project/prosto_metal_detection\\display.kicad_sch",
+        "paper": {
+            "paper_height": 210,
+            "paper_width": 297
+        },
+        "symbols": [
+            {
+                "reference": "#PWR028",
+                "x_position": 71.12,
+                "y_position": 63.5,
+                "rotation": 0
+            },
+            {
+                "reference": "J3",
+                "x_position": 82.55,
+                "y_position": 120.65,
+                "rotation": 0
+            },
+            {
+                "reference": "C21",
+                "x_position": 74.93,
+                "y_position": 63.5,
+                "rotation": 270
+            },
+            {
+                "reference": "C8",
+                "x_position": 83.82,
+                "y_position": 96.52,
+                "rotation": 0
+            },
+            {
+                "reference": "C6",
+                "x_position": 88.9,
+                "y_position": 66.04,
+                "rotation": 0
+            },
+            {
+                "reference": "U7",
+                "x_position": 81.28,
+                "y_position": 71.12,
+                "rotation": 0
+            },
+            {
+                "reference": "R2",
+                "x_position": 50.8,
+                "y_position": 69.85,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR029",
+                "x_position": 71.12,
+                "y_position": 58.42,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR032",
+                "x_position": 87.63,
+                "y_position": 123.19,
+                "rotation": 0
+            },
+            {
+                "reference": "U9",
+                "x_position": 135.89,
+                "y_position": 91.44,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR027",
+                "x_position": 78.74,
+                "y_position": 78.74,
+                "rotation": 0
+            },
+            {
+                "reference": "C22",
+                "x_position": 81.28,
+                "y_position": 58.42,
+                "rotation": 0
+            },
+            {
+                "reference": "C7",
+                "x_position": 74.93,
+                "y_position": 58.42,
+                "rotation": 270
+            },
+            {
+                "reference": "#PWR026",
+                "x_position": 73.66,
+                "y_position": 73.66,
+                "rotation": 0
+            },
+            {
+                "reference": "R9",
+                "x_position": 83.82,
+                "y_position": 85.09,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR031",
+                "x_position": 50.8,
+                "y_position": 66.04,
+                "rotation": 180
+            },
+            {
+                "reference": "#PWR025",
+                "x_position": 121.92,
+                "y_position": 93.98,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR030",
+                "x_position": 81.28,
+                "y_position": 53.34,
+                "rotation": 180
+            }
+        ],
+        "sheet_files": []
+    },
+    {
+        "sheet_name": "RX_Stage",
+        "sheet_path": "C:/kicad_project/prosto_metal_detection\\RX.kicad_sch",
+        "paper": {
+            "paper_height": 210,
+            "paper_width": 297
+        },
+        "symbols": [
+            {
+                "reference": "D2",
+                "x_position": 142.24,
+                "y_position": 86.36,
+                "rotation": 270
+            },
+            {
+                "reference": "#PWR010",
+                "x_position": 93.98,
+                "y_position": 76.2,
+                "rotation": 270
+            },
+            {
+                "reference": "U8",
+                "x_position": 119.38,
+                "y_position": 74.93,
+                "rotation": 0
+            },
+            {
+                "reference": "U3",
+                "x_position": 163.83,
+                "y_position": 74.93,
+                "rotation": 0
+            },
+            {
+                "reference": "J5",
+                "x_position": 104.14,
+                "y_position": 151.13,
+                "rotation": 0
+            },
+            {
+                "reference": "R8",
+                "x_position": 182.88,
+                "y_position": 74.93,
+                "rotation": 270
+            },
+            {
+                "reference": "R10",
+                "x_position": 152.4,
+                "y_position": 74.93,
+                "rotation": 0
+            },
+            {
+                "reference": "R14",
+                "x_position": 135.89,
+                "y_position": 82.55,
+                "rotation": 270
+            },
+            {
+                "reference": "D4",
+                "x_position": 146.05,
+                "y_position": 62.23,
+                "rotation": 90
+            },
+            {
+                "reference": "#PWR037",
+                "x_position": 142.24,
+                "y_position": 90.17,
+                "rotation": 0
+            },
+            {
+                "reference": "R15",
+                "x_position": 132.08,
+                "y_position": 66.04,
+                "rotation": 270
+            },
+            {
+                "reference": "#PWR033",
+                "x_position": 96.52,
+                "y_position": 124.46,
+                "rotation": 0
+            },
+            {
+                "reference": "R7",
+                "x_position": 99.06,
+                "y_position": 76.2,
+                "rotation": 90
+            },
+            {
+                "reference": "U8",
+                "x_position": 119.38,
+                "y_position": 74.93,
+                "rotation": 0
+            },
+            {
+                "reference": "C23",
+                "x_position": 151.13,
+                "y_position": 62.23,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR039",
+                "x_position": 116.84,
+                "y_position": 82.55,
+                "rotation": 270
+            },
+            {
+                "reference": "#PWR035",
+                "x_position": 151.13,
+                "y_position": 90.17,
+                "rotation": 0
+            },
+            {
+                "reference": "J4",
+                "x_position": 135.89,
+                "y_position": 118.11,
+                "rotation": 0
+            },
+            {
+                "reference": "C3",
+                "x_position": 151.13,
+                "y_position": 86.36,
+                "rotation": 0
+            },
+            {
+                "reference": "D7",
+                "x_position": 142.24,
+                "y_position": 69.85,
+                "rotation": 270
+            },
+            {
+                "reference": "#PWR038",
+                "x_position": 142.24,
+                "y_position": 73.66,
+                "rotation": 90
+            },
+            {
+                "reference": "D3",
+                "x_position": 146.05,
+                "y_position": 78.74,
+                "rotation": 90
+            },
+            {
+                "reference": "#PWR036",
+                "x_position": 151.13,
+                "y_position": 57.15,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR011",
+                "x_position": 160.02,
+                "y_position": 86.36,
+                "rotation": 0
+            },
+            {
+                "reference": "R6",
+                "x_position": 99.06,
+                "y_position": 68.58,
+                "rotation": 90
+            },
+            {
+                "reference": "J6",
+                "x_position": 93.98,
+                "y_position": 116.84,
+                "rotation": 90
+            }
+        ],
+        "sheet_files": []
+    },
+    {
+        "sheet_name": "TX_Stage",
+        "sheet_path": "C:/kicad_project/prosto_metal_detection\\TX.kicad_sch",
+        "paper": {
+            "paper_height": 210,
+            "paper_width": 297
+        },
+        "symbols": [
+            {
+                "reference": "#PWR09",
+                "x_position": 133.35,
+                "y_position": 68.58,
+                "rotation": 90
+            },
+            {
+                "reference": "#PWR08",
+                "x_position": 83.82,
+                "y_position": 52.07,
+                "rotation": 90
+            },
+            {
+                "reference": "#PWR034",
+                "x_position": 109.22,
+                "y_position": 83.82,
+                "rotation": 90
+            },
+            {
+                "reference": "#PWR07",
+                "x_position": 76.2,
+                "y_position": 78.74,
+                "rotation": 0
+            },
+            {
+                "reference": "U4",
+                "x_position": 76.2,
+                "y_position": 68.58,
+                "rotation": 0
+            },
+            {
+                "reference": "R5",
+                "x_position": 99.06,
+                "y_position": 73.66,
+                "rotation": 270
+            },
+            {
+                "reference": "R4",
+                "x_position": 99.06,
+                "y_position": 64.77,
+                "rotation": 270
+            },
+            {
+                "reference": "C15",
+                "x_position": 128.27,
+                "y_position": 58.42,
+                "rotation": 90
+            },
+            {
+                "reference": "R12",
+                "x_position": 109.22,
+                "y_position": 78.74,
+                "rotation": 0
+            },
+            {
+                "reference": "Q1",
+                "x_position": 113.03,
+                "y_position": 63.5,
+                "rotation": 0
+            },
+            {
+                "reference": "C1",
+                "x_position": 80.01,
+                "y_position": 52.07,
+                "rotation": 90
+            },
+            {
+                "reference": "R13",
+                "x_position": 109.22,
+                "y_position": 59.69,
+                "rotation": 0
+            },
+            {
+                "reference": "Q2",
+                "x_position": 113.03,
+                "y_position": 74.93,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01",
+                "x_position": 109.22,
+                "y_position": 54.61,
+                "rotation": 90
+            }
+        ],
+        "sheet_files": []
+    },
+    {
+        "sheet_name": "Power_Stage",
+        "sheet_path": "C:/kicad_project/prosto_metal_detection\\power.kicad_sch",
+        "paper": {
+            "paper_height": 210,
+            "paper_width": 297
+        },
+        "symbols": [
+            {
+                "reference": "U6",
+                "x_position": 157.48,
+                "y_position": 43.18,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR041",
+                "x_position": 152.4,
+                "y_position": 72.39,
+                "rotation": 0
+            },
+            {
+                "reference": "#FLG02",
+                "x_position": 243.84,
+                "y_position": 62.23,
+                "rotation": 0
+            },
+            {
+                "reference": "L1",
+                "x_position": 208.28,
+                "y_position": 55.88,
+                "rotation": 0
+            },
+            {
+                "reference": "R1",
+                "x_position": 172.72,
+                "y_position": 71.12,
+                "rotation": 90
+            },
+            {
+                "reference": "#PWR05",
+                "x_position": 224.79,
+                "y_position": 74.93,
+                "rotation": 0
+            },
+            {
+                "reference": "L2",
+                "x_position": 144.78,
+                "y_position": 55.88,
+                "rotation": 0
+            },
+            {
+                "reference": "#FLG03",
+                "x_position": 144.78,
+                "y_position": 72.39,
+                "rotation": 90
+            },
+            {
+                "reference": "C13",
+                "x_position": 243.84,
+                "y_position": 71.12,
+                "rotation": 0
+            },
+            {
+                "reference": "C14",
+                "x_position": 162.56,
+                "y_position": 63.5,
+                "rotation": 90
+            },
+            {
+                "reference": "D1",
+                "x_position": 186.69,
+                "y_position": 85.09,
+                "rotation": 0
+            },
+            {
+                "reference": "D5",
+                "x_position": 201.93,
+                "y_position": 50.8,
+                "rotation": 0
+            },
+            {
+                "reference": "FB2",
+                "x_position": 144.78,
+                "y_position": 67.31,
+                "rotation": 270
+            },
+            {
+                "reference": "D6",
+                "x_position": 151.13,
+                "y_position": 50.8,
+                "rotation": 0
+            },
+            {
+                "reference": "C9",
+                "x_position": 158.75,
+                "y_position": 90.17,
+                "rotation": 0
+            },
+            {
+                "reference": "U2",
+                "x_position": 224.79,
+                "y_position": 62.23,
+                "rotation": 0
+            },
+            {
+                "reference": "C11",
+                "x_position": 148.59,
+                "y_position": 62.23,
+                "rotation": 270
+            },
+            {
+                "reference": "C10",
+                "x_position": 204.47,
+                "y_position": 60.96,
+                "rotation": 270
+            },
+            {
+                "reference": "#PWR03",
+                "x_position": 191.77,
+                "y_position": 57.15,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR04",
+                "x_position": 157.48,
+                "y_position": 57.15,
+                "rotation": 0
+            },
+            {
+                "reference": "C24",
+                "x_position": 204.47,
+                "y_position": 68.58,
+                "rotation": 90
+            },
+            {
+                "reference": "#PWR040",
+                "x_position": 200.66,
+                "y_position": 68.58,
+                "rotation": 0
+            },
+            {
+                "reference": "#FLG04",
+                "x_position": 193.04,
+                "y_position": 87.63,
+                "rotation": 0
+            },
+            {
+                "reference": "R3",
+                "x_position": 162.56,
+                "y_position": 71.12,
+                "rotation": 90
+            },
+            {
+                "reference": "C2",
+                "x_position": 177.8,
+                "y_position": 90.17,
+                "rotation": 0
+            },
+            {
+                "reference": "C25",
+                "x_position": 148.59,
+                "y_position": 72.39,
+                "rotation": 90
+            },
+            {
+                "reference": "J1",
+                "x_position": 199.39,
+                "y_position": 85.09,
+                "rotation": 0
+            },
+            {
+                "reference": "FB1",
+                "x_position": 208.28,
+                "y_position": 64.77,
+                "rotation": 270
+            },
+            {
+                "reference": "#PWR02",
+                "x_position": 193.04,
+                "y_position": 87.63,
+                "rotation": 270
+            },
+            {
+                "reference": "#PWR06",
+                "x_position": 157.48,
+                "y_position": 71.12,
+                "rotation": 270
+            },
+            {
+                "reference": "#FLG01",
+                "x_position": 208.28,
+                "y_position": 71.12,
+                "rotation": 90
+            },
+            {
+                "reference": "U1",
+                "x_position": 195.58,
+                "y_position": 43.18,
+                "rotation": 0
+            },
+            {
+                "reference": "C12",
+                "x_position": 233.68,
+                "y_position": 69.85,
+                "rotation": 0
+            }
+        ],
+        "sheet_files": []
+    }
+]

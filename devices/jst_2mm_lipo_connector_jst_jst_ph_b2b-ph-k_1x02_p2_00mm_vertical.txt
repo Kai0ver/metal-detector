@@ -1,0 +1,15 @@
+PACKAGE 'jst_ph_b2b-ph-k_1x02_p2_00mm_vertical'
+CLASS IC
+PINCOUNT 4
+PINORDER MAIN ,
+	-__1,
+	+__2,
+	NC1__NC1,
+	NC2__NC2
+FUNCTION MAIN MAIN ,
+	1,
+	2,
+	NC1,
+	NC2
+PACKAGEPROP VALUE JST_2mm_LiPo
+END

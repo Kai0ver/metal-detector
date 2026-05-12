@@ -1,0 +1,224 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "1f38ed0e-3e8a-4cb5-822b-260e69349821")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 83.82 15.24)
+		(size 59.69 87.63)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "19e9c84d-238f-4488-a2ce-0fb55f4e4792")
+		(property "Sheetname" "MCU_Core"
+			(at 83.82 14.5284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU.kicad_sch"
+			(at 83.82 103.4546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "prosto metal detection"
+				(path "/1f38ed0e-3e8a-4cb5-822b-260e69349821"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 152.4 16.51)
+		(size 59.69 87.63)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "325a5ccf-a4f5-4ca4-933c-83b7f7c0c1cb")
+		(property "Sheetname" "Display_UI"
+			(at 152.4 15.7984 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "display.kicad_sch"
+			(at 152.4 104.7246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "prosto metal detection"
+				(path "/1f38ed0e-3e8a-4cb5-822b-260e69349821"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 220.98 17.78)
+		(size 59.69 87.63)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "6252e883-fac0-40df-855f-48b160a59745")
+		(property "Sheetname" "RX_Stage"
+			(at 220.98 17.0684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "RX.kicad_sch"
+			(at 220.98 105.9946 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "prosto metal detection"
+				(path "/1f38ed0e-3e8a-4cb5-822b-260e69349821"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 16.51 13.97)
+		(size 59.69 87.63)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "8f8c9f87-c965-432c-850e-8f9cfecb79a4")
+		(property "Sheetname" "TX_Stage"
+			(at 16.51 13.2584 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "TX.kicad_sch"
+			(at 16.51 102.1846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "prosto metal detection"
+				(path "/1f38ed0e-3e8a-4cb5-822b-260e69349821"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 15.24 138.43)
+		(size 110.49 46.99)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "c548f315-c04f-4815-af56-7db8c0ac5ebb")
+		(property "Sheetname" "Power_Stage"
+			(at 15.24 137.7184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 15.24 186.0046 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "prosto metal detection"
+				(path "/1f38ed0e-3e8a-4cb5-822b-260e69349821"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
